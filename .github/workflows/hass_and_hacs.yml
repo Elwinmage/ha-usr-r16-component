@@ -2,6 +2,13 @@ name: HA and HACS
 
 on:
   push:
+    # The pre-commit autoupdate branch is validated through its pull request only. Once its
+    # pull request is merged, the weekly run pushes the branch again and deletes it at once
+    # (nothing left to propose): the HACS action then asks GitHub for a branch that is gone.
+    branches-ignore:
+      - ci/pre-commit-autoupdate
+    tags:
+      - "**"
   pull_request:
   schedule:
     - cron: "0 0 * * *"

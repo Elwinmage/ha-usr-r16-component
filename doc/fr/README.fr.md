@@ -1,4 +1,5 @@
 # USR-R16 pour Home Assistant 🔌
+> <a href="https://elwinmage.github.io/elwintech/"><img src="https://raw.githubusercontent.com/Elwinmage/elwintech/main/assets/icones/ha-house-view-component.webp" height="24" align="absmiddle" alt="ElwinTech" /></a> Fait partie d'[**ElwinTech**](https://elwinmage.github.io/elwintech/) — toute la maison dans Home Assistant, avec sa vue 3D animée : bâtiment, eau, aquarium, entretien et infrastructure.
 
 <p align="center">
   <img src="../../custom_components/usr_r16/brand/logo.png" width="50%"/>
